@@ -90,7 +90,7 @@ jobs:
             - VARIANT: ubootmod (FIT in ubi volume, env in ubi volumes)
             - MULTI_LAYOUT: 0, FIXED_MTDPARTS: ignored (forced off by ubootmod)
             - mtdparts: bl2 1M / u-boot-env 512K / factory 2M / fip 2M / ubi 122.5M
-            - built-in env: bootcmd=mtkboardboot, glbtn_key=reset
+            - built-in env: bootcmd=mtkboardboot, glbtn_key=reset,mesh
             Flash only the FIP first; keep the stock BL2 (DDR4) unless needed.
           files: upload/*
         env:
